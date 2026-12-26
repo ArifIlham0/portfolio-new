@@ -3,17 +3,33 @@ const ProjectLists = {
         {
             num: "01",
             category: "Mobile App",
+            title: "balé by BTN",
+            description: "All-in-one digital banking super app combining seamless transactions, KPR, and lifestyle.",
+            image: "/assets/btn.jpeg",
+            app_store: "https://apps.apple.com/id/app/bale-by-btn/id6443466424",
+            play_store: "https://play.google.com/store/apps/details?id=id.co.btn.mobilebanking.android",
+            website: null,
+            stack: [
+                {
+                    name: "Kotlin",
+                },
+                {
+                    name: "Spring Boot",
+                },
+            ],
+        },
+        {
+            num: "02",
+            category: "Mobile App",
             title: "Banggai Digital Service",
             description: "One App for Multiple Solutions and Citizen Services in Banggai Regency.",
             image: "/assets/banggai-digital-service.png",
-            // image: "/assets/banggai-digital-service-fake.jpeg",
             app_store: "https://apps.apple.com/id/app/banggai-digital-service/id6754150070",
             play_store: "https://play.google.com/store/apps/details?id=id.caliana.digitalServiceBanggai",
             website: null,
             stack: [
                 {
                     name: "Flutter",
-                    // name: "React Native",
                 },
                 {
                     name: "Fastify",
@@ -27,7 +43,7 @@ const ProjectLists = {
             ],
         },
         {
-            num: "02",
+            num: "03",
             category: "Mobile App",
             title: "MyZetta",
             description: "A dedicated app to monitor your Zetta internet service more efficiently.",
@@ -52,7 +68,7 @@ const ProjectLists = {
             ],
         },
         {
-            num: "03",
+            num: "04",
             category: "Mobile App & Web",
             title: "GURUBOT",
             description: "Innovative AI app helping kids learn reading, writing, and math with fun games.",
@@ -71,7 +87,7 @@ const ProjectLists = {
             ],
         },
         {
-            num: "04",
+            num: "05",
             category: "Mobile App",
             title: "Caliana ClockWise",
             description: "Mobile HR solution for accurate attendance, instant leave, and door access integration.",
@@ -95,7 +111,7 @@ const ProjectLists = {
             ],
         },
         {
-            num: "05",
+            num: "06",
             category: "Mobile App & Web",
             title: "Spirit - Layanan Rumah Tangga",
             description: "Spirit connects you with vetted pros for rejuvenating massages and home cleaning.",
@@ -117,7 +133,7 @@ const ProjectLists = {
             ],
         },
         {
-            num: "06",
+            num: "07",
             category: "Mobile App & Web",
             title: "Maritim Muda Connect",
             description: "App connecting Indonesian maritime youth to collaborate and boost economic growth.",
@@ -138,7 +154,7 @@ const ProjectLists = {
             ],
         },
         {
-            num: "07",
+            num: "08",
             category: "Mobile App & Web",
             title: "Vocasia",
             description: "Affordable educational marketplace & LMS platform for sharing structured skills.",
@@ -164,7 +180,7 @@ const ProjectLists = {
             ],
         },
         {
-            num: "08",
+            num: "09",
             category: "Mobile App & Web",
             title: "Nusa Property",
             description: "A comprehensive digital ecosystem for modern property ownership in Indonesia.",
