@@ -15,8 +15,12 @@ const Data = {
                 company: "PT Bank Tabungan Negara (Persero) Tbk",
                 position: "Android Developer",
                 duration: "Oct 2026 - Present",
-                description: "",
-                highlights: [],
+                description: "Developing and maintaining core Android features for balé by BTN using Kotlin and XML, delivering reliable and scalable digital banking experiences for customers.",
+                highlights: [
+                    "Develop and maintain Android application features to support evolving business requirements and digital banking initiatives.",
+                    "Implement and enhance core application functionalities, ensuring seamless integration with backend services and third-party APIs.",
+                    "Apply best practices and architectural principles to improve code quality, maintainability, and application scalability.",
+                ],
                 technologies: ["Kotlin", "XML", "REST APIs"]
             },
             {
