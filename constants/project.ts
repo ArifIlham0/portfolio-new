@@ -8,7 +8,7 @@ const ProjectLists = {
             image: "/assets/btn.jpeg",
             app_store: "https://apps.apple.com/id/app/bale-by-btn/id6443466424",
             play_store: "https://play.google.com/store/apps/details?id=id.co.btn.mobilebanking.android",
-            website: null,
+            website: "https://www.btn.co.id/id/individual/jasa-layanan/e-channels/bale-by-btn",
             stack: [
                 {
                     name: "Kotlin",
